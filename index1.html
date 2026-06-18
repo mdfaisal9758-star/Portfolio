@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | Mohd Faisal</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">MF.</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="btn-primary nav-hire">Hire Me</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="grid-lines"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><span></span> Available for freelance</div>
+    <h1>Hi, I'm <span>Mohd Faisal</span><br>I Build Digital Experiences</h1>
+    <div class="typed-wrap">
+      I'm a <span class="typed-text" id="typed"></span><span class="cursor"></span>
+    </div>
+    <p>Full Stack Developer passionate about crafting elegant solutions. I turn complex problems into simple, beautiful, and intuitive products that users love.</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary">View My Work</a>
+      <a href="#contact" class="btn-outline">Get In Touch</a>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+    SCROLL
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-grid">
+    <div>
+      <div class="about-avatar">
+        <div class="avatar-ring"></div>
+        <div class="avatar-img">MF</div>
+      </div>
+    </div>
+    <div class="about-text fade-in">
+      <div class="section-label">About Me</div>
+      <h2 class="section-title">Crafting <span>Code</span> with Passion</h2>
+      <div class="divider"></div>
+      <p>I'm <strong>Mohd Faisal</strong> — a Full Stack Developer with 1 year of hands-on experience building modern web applications. I specialize in React, Node.js, and delivering clean, performant digital products that make a real impact.</p>
+      <p>When I'm not coding, I'm exploring new technologies, contributing to open source, and sharpening my skills every day. I believe great software is about solving real problems with elegance and purpose.</p>
+      <div class="stats-row">
+        <div class="stat"><div class="stat-num" id="c1">0</div><div class="stat-label">Projects Done</div></div>
+        <div class="stat"><div class="stat-num" id="c2">0</div><div class="stat-label">Happy Clients</div></div>
+        <div class="stat"><div class="stat-num" id="c3">0</div><div class="stat-label">Year Experience</div></div>
+        <div class="stat"><div class="stat-num" id="c4">0</div><div class="stat-label">GitHub Stars</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-label">What I Know</div>
+  <h2 class="section-title">My <span>Tech Stack</span></h2>
+  <div class="divider"></div>
+  <div class="skills-grid">
+    <div class="skill-card fade-in">
+      <div class="skill-icon">⚛️</div>
+      <h3>Frontend</h3>
+      <div class="skill-tags">
+        <span class="tag">React</span><span class="tag">Next.js</span><span class="tag">TypeScript</span>
+        <span class="tag">Tailwind CSS</span><span class="tag">Framer Motion</span>
+      </div>
+    </div>
+    <div class="skill-card fade-in">
+      <div class="skill-icon">⚙️</div>
+      <h3>Backend</h3>
+      <div class="skill-tags">
+        <span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">Python</span>
+        <span class="tag">Django</span><span class="tag">GraphQL</span>
+      </div>
+    </div>
+    <div class="skill-card fade-in">
+      <div class="skill-icon">🗄️</div>
+      <h3>Database</h3>
+      <div class="skill-tags">
+        <span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">Redis</span>
+        <span class="tag">Prisma</span><span class="tag">MySQL</span>
+      </div>
+    </div>
+    <div class="skill-card fade-in">
+      <div class="skill-icon">☁️</div>
+      <h3>DevOps &amp; Cloud</h3>
+      <div class="skill-tags">
+        <span class="tag">AWS</span><span class="tag">Docker</span><span class="tag">CI/CD</span>
+        <span class="tag">Vercel</span><span class="tag">Netlify</span>
+      </div>
+    </div>
+    <div class="skill-card fade-in">
+      <div class="skill-icon">📱</div>
+      <h3>Mobile</h3>
+      <div class="skill-tags">
+        <span class="tag">React Native</span><span class="tag">Expo</span>
+        <span class="tag">PWA</span><span class="tag">Responsive Design</span>
+      </div>
+    </div>
+    <div class="skill-card fade-in">
+      <div class="skill-icon">🛠️</div>
+      <h3>Tools</h3>
+      <div class="skill-tags">
+        <span class="tag">Git</span><span class="tag">Figma</span><span class="tag">Jest</span>
+        <span class="tag">Webpack</span><span class="tag">VS Code</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+  <div class="section-label">My Work</div>
+  <h2 class="section-title">Featured <span>Projects</span></h2>
+  <div class="divider"></div>
+  <div class="projects-grid">
+
+    <div class="project-card fade-in">
+      <div class="project-preview p1">
+        <svg width="120" height="80" viewBox="0 0 120 80">
+          <rect x="10" y="10" width="100" height="60" rx="8" fill="none" stroke="#6C63FF" stroke-width="1.5"/>
+          <line x1="10" y1="28" x2="110" y2="28" stroke="#6C63FF" stroke-width="1"/>
+          <circle cx="22" cy="19" r="4" fill="#FF6B6B"/>
+          <circle cx="36" cy="19" r="4" fill="#FFD700"/>
+          <circle cx="50" cy="19" r="4" fill="#00D4FF"/>
+          <rect x="20" y="38" width="50" height="6" rx="3" fill="#6C63FF" opacity="0.5"/>
+          <rect x="20" y="50" width="30" height="4" rx="2" fill="#8888AA" opacity="0.5"/>
+        </svg>
+        <div class="project-badge">Web App</div>
+      </div>
+      <div class="project-body">
+        <h3>DevFlow — Project Manager</h3>
+        <p>Real-time project management tool with Kanban boards, sprint planning, and team collaboration built for dev teams.</p>
+        <div class="project-tech">
+          <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Socket.io</span><span class="tag">MongoDB</span>
+        </div>
+        <div class="project-links">
+          <a href="#" class="plink">↗ Live Demo</a>
+          <a href="#" class="plink">⌥ GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card fade-in">
+      <div class="project-preview p2">
+        <svg width="120" height="80" viewBox="0 0 120 80">
+          <circle cx="60" cy="40" r="28" fill="none" stroke="#00D4FF" stroke-width="1.5"/>
+          <circle cx="60" cy="40" r="16" fill="none" stroke="#00D4FF" stroke-width="1" opacity="0.5"/>
+          <line x1="32" y1="40" x2="88" y2="40" stroke="#00D4FF" stroke-width="1" opacity="0.4"/>
+          <line x1="60" y1="12" x2="60" y2="68" stroke="#00D4FF" stroke-width="1" opacity="0.4"/>
+          <circle cx="60" cy="40" r="4" fill="#00D4FF"/>
+        </svg>
+        <div class="project-badge">SaaS</div>
+      </div>
+      <div class="project-body">
+        <h3>Pulse — Analytics Dashboard</h3>
+        <p>Analytics platform with real-time data visualization, custom reports, and AI-powered insights for businesses.</p>
+        <div class="project-tech">
+          <span class="tag">Next.js</span><span class="tag">D3.js</span><span class="tag">Python</span><span class="tag">PostgreSQL</span>
+        </div>
+        <div class="project-links">
+          <a href="#" class="plink">↗ Live Demo</a>
+          <a href="#" class="plink">⌥ GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card fade-in">
+      <div class="project-preview p3">
+        <svg width="120" height="80" viewBox="0 0 120 80">
+          <rect x="20" y="20" width="80" height="50" rx="6" fill="none" stroke="#00FF88" stroke-width="1.5"/>
+          <rect x="30" y="30" width="25" height="30" rx="3" fill="rgba(0,255,136,0.15)"/>
+          <rect x="65" y="30" width="25" height="14" rx="3" fill="rgba(0,255,136,0.15)"/>
+          <rect x="65" y="48" width="25" height="12" rx="3" fill="rgba(0,255,136,0.15)"/>
+        </svg>
+        <div class="project-badge">E-Commerce</div>
+      </div>
+      <div class="project-body">
+        <h3>ShopNest — E-Commerce</h3>
+        <p>Full-featured e-commerce solution with dynamic product pages, cart management, Stripe payments, and admin dashboard.</p>
+        <div class="project-tech">
+          <span class="tag">React</span><span class="tag">Stripe</span><span class="tag">Redux</span><span class="tag">Express</span>
+        </div>
+        <div class="project-links">
+          <a href="#" class="plink">↗ Live Demo</a>
+          <a href="#" class="plink">⌥ GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card fade-in">
+      <div class="project-preview p4">
+        <svg width="120" height="80" viewBox="0 0 120 80">
+          <rect x="15" y="15" width="90" height="55" rx="6" fill="none" stroke="#FF6B6B" stroke-width="1.5"/>
+          <circle cx="35" cy="38" r="12" fill="none" stroke="#FF6B6B" stroke-width="1" opacity="0.6"/>
+          <rect x="55" y="28" width="40" height="5" rx="2" fill="#FF6B6B" opacity="0.5"/>
+          <rect x="55" y="38" width="30" height="4" rx="2" fill="#FF6B6B" opacity="0.3"/>
+          <rect x="55" y="48" width="35" height="4" rx="2" fill="#FF6B6B" opacity="0.3"/>
+        </svg>
+        <div class="project-badge">Portfolio</div>
+      </div>
+      <div class="project-body">
+        <h3>SnapFolio — Portfolio Builder</h3>
+        <p>Drag-and-drop portfolio builder for developers and designers to create beautiful portfolios without writing any code.</p>
+        <div class="project-tech">
+          <span class="tag">React</span><span class="tag">DnD Kit</span><span class="tag">Firebase</span><span class="tag">Tailwind</span>
+        </div>
+        <div class="project-links">
+          <a href="#" class="plink">↗ Live Demo</a>
+          <a href="#" class="plink">⌥ GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card fade-in">
+      <div class="project-preview p5">
+        <svg width="120" height="80" viewBox="0 0 120 80">
+          <rect x="10" y="20" width="45" height="50" rx="5" fill="none" stroke="#A78BFA" stroke-width="1.5"/>
+          <rect x="65" y="10" width="45" height="60" rx="5" fill="none" stroke="#A78BFA" stroke-width="1.5"/>
+          <line x1="55" y1="40" x2="65" y2="35" stroke="#A78BFA" stroke-width="1" opacity="0.5"/>
+          <circle cx="32" cy="45" r="8" fill="rgba(167,139,250,0.2)"/>
+          <circle cx="87" cy="40" r="10" fill="rgba(167,139,250,0.2)"/>
+        </svg>
+        <div class="project-badge">Mobile</div>
+      </div>
+      <div class="project-body">
+        <h3>TaskBuddy — Todo App</h3>
+        <p>Cross-platform task management app with reminders, categories, collaboration features and beautiful dark UI.</p>
+        <div class="project-tech">
+          <span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">SQLite</span><span class="tag">Redux</span>
+        </div>
+        <div class="project-links">
+          <a href="#" class="plink">↗ Live Demo</a>
+          <a href="#" class="plink">⌥ GitHub</a>
+        </div>
+      </div>
+    </div>
+
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-label">My Journey</div>
+  <h2 class="section-title">Work <span>Experience</span></h2>
+  <div class="divider"></div>
+  <div class="timeline">
+    <div class="timeline-item fade-in">
+      <div class="timeline-dot"></div>
+      <div class="timeline-date">2025 — Present</div>
+      <h3>Junior Frontend Developer</h3>
+      <h4>MD Tech Solutions, Meerut</h4>
+      <p>Building and maintaining Frontend web applications for clients across e-commerce, education, and SaaS domains. Delivering 10+ projects using React, Node.js, and MongoDB.</p>
+    </div>
+    <div class="timeline-item fade-in">
+      <div class="timeline-dot"></div>
+      <div class="timeline-date">2025 — 2026</div>
+      <h3>Web Developer Intern</h3>
+      <h4>DigitalCraft Agency, Remote</h4>
+      <p>Developed responsive UI components, converted Figma designs to pixel-perfect code, and assisted backend team in REST API integration. Completed 3 client projects independently.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="section-label">Let's Talk</div>
+  <h2 class="section-title">Get In <span>Touch</span></h2>
+  <div class="divider"></div>
+  <div class="contact-grid">
+    <div class="contact-info fade-in">
+      <p>I'm always open to discussing new projects, creative ideas, or opportunities. Whether you have a question or just want to say hi — my inbox is always open!</p>
+      <div class="social-links">
+        <a href="#" class="social-link">💼 LinkedIn</a>
+        <a href="#" class="social-link">🐙 GitHub</a>
+        <a href="#" class="social-link">🐦 Twitter</a>
+        <a href="#" class="social-link">📧 Email</a>
+      </div>
+    </div>
+    <div class="contact-form fade-in">
+      <div class="form-group">
+        <label>YOUR NAME</label>
+        <input type="text" placeholder="Your Name">
+      </div>
+      <div class="form-group">
+        <label>EMAIL ADDRESS</label>
+        <input type="email" placeholder="faisal@email.com">
+      </div>
+      <div class="form-group">
+        <label>MESSAGE</label>
+        <textarea placeholder="Let's build something amazing together..."></textarea>
+      </div>
+      <button class="btn-primary" id="sendBtn">Send Message</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Designed &amp; Built with <span>♥</span> by Mohd Faisal &nbsp;·&nbsp; 2024</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
